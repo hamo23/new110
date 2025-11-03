@@ -34,7 +34,7 @@
     .card {
       width: 100%;
       max-width: var(--max-width);
-      background: url('https://images.unsplash.com/photo-1600490217694-5d1c9b4c6c38?fit=crop&w=420&h=320') center/cover no-repeat; /* صورة الخلفية */
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
       border-radius: calc(var(--radius) + 6px);
       padding: 26px;
       box-shadow: var(--shadow);
